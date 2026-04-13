@@ -1,0 +1,8 @@
+{
+"name":"NADRGO",
+"short_name":"NADRGO",
+"start_url":"./index.html",
+"display":"standalone",
+"background_color":"#0a0b10",
+"theme_color":"#0a0b10"
+}
